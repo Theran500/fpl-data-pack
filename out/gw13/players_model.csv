@@ -1,67 +1,67 @@
 player_id,name,pos,club,now_price,owned_by_%,xG_last4,xA_last4,xGI_last4,npXGI90_last6,shots_box_last4,big_chances_last4,key_passes_last4,mins_last4,expected_minutes_gw+1,proj_points_gw+1,proj_points_next3,injury_status,notes,legend_weight
 411,Erling Haaland,FWD,MCI,15.7,75.4,,,,,,,,,100.0,,,,,1.0
-40,Morgan Rogers,MID,CHE,8.3,54.6,,,,,,,,,,,,,,1.0
-115,Maxim De Cuyper,DEF,BHA,5.6,51.1,,,,,,,,,,,,,,1.0
+40,Morgan Rogers,MID,CHE,8.3,54.4,,,,,,,,,,,,,,1.0
+115,Maxim De Cuyper,DEF,BHA,5.6,51.2,,,,,,,,,,,,,,1.0
 124,Pascal Groß,MID,BHA,6.4,50.0,,,,,,,,,,,,,,1.0
 8,Riccardo Calafiori,DEF,ARS,5.9,47.9,,,,,,,,,100.0,,,,,1.0
-1,David Raya Martín,GKP,ARS,6.2,42.7,,,,,,,,,75.0,,,,,1.0
-166,Nicolas Jackson,FWD,AVL,7.3,37.4,,,,,,,,,,,,,,1.0
-68,Marcus Tavernier,MID,BOU,6.8,34.6,,,,,,,,,,,,,,1.0
-399,Rayan Cherki,MID,MCI,7.8,29.2,,,,,,,,,,,,,,1.0
-379,Alexander Isak,FWD,LIV,9.4,29.2,,,,,,,,,100.0,,,,,1.0
-79,Francisco Evanilson de Lima Barbosa,FWD,BOU,6.6,28.7,,,,,,,,,,,,,,1.0
+1,David Raya Martín,GKP,ARS,6.2,42.6,,,,,,,,,75.0,,,,,1.0
+166,Nicolas Jackson,FWD,AVL,7.3,37.3,,,,,,,,,,,,,,1.0
+68,Marcus Tavernier,MID,BOU,6.8,34.7,,,,,,,,,,,,,,1.0
+379,Alexander Isak,FWD,LIV,9.4,29.4,,,,,,,,,100.0,,,,,1.0
+399,Rayan Cherki,MID,MCI,7.8,29.1,,,,,,,,,,,,,,1.0
+79,Francisco Evanilson de Lima Barbosa,FWD,BOU,6.6,28.9,,,,,,,,,,,,,,1.0
 4,Gabriel dos Santos Magalhães,DEF,ARS,8.1,27.0,,,,,,,,,,,,,,1.0
-165,João Pedro Junqueira de Jesus,FWD,CHE,7.5,26.1,,,,,,,,,,,,,,1.0
-109,Bart Verbruggen,GKP,BHA,4.8,25.7,,,,,,,,,,,,,,1.0
-154,Cole Palmer,MID,CHE,9.7,25.3,,,,,,,,,100.0,,,,,1.0
+165,João Pedro Junqueira de Jesus,FWD,CHE,7.5,26.0,,,,,,,,,,,,,,1.0
+109,Bart Verbruggen,GKP,BHA,4.8,25.8,,,,,,,,,,,,,,1.0
 31,Ezri Konsa Ngoyo,DEF,ARS,4.9,25.1,,,,,,,,,100.0,,,,,1.0
-112,Jan Paul van Hecke,DEF,TOT,5.2,21.6,,,,,,,,,100.0,,,,,1.0
-426,Bruno Borges Fernandes,MID,MUN,11.6,19.9,,,,,,,,,75.0,,,,,1.0
-346,Dominic Calvert-Lewin,FWD,LEE,6.1,19.7,,,,,,,,,100.0,,,,,1.0
-391,Joško Gvardiol,DEF,MCI,5.5,18.1,,,,,,,,,100.0,,,,,1.0
-366,Florian Wirtz,MID,LIV,7.6,17.2,,,,,,,,,100.0,,,,,1.0
+154,Cole Palmer,MID,CHE,9.7,25.1,,,,,,,,,100.0,,,,,1.0
+112,Jan Paul van Hecke,DEF,TOT,5.2,21.7,,,,,,,,,100.0,,,,,1.0
+346,Dominic Calvert-Lewin,FWD,LEE,6.1,19.8,,,,,,,,,100.0,,,,,1.0
+426,Bruno Borges Fernandes,MID,MUN,11.6,19.8,,,,,,,,,100.0,,,,,1.0
+391,Joško Gvardiol,DEF,MCI,5.5,18.0,,,,,,,,,100.0,,,,,1.0
+366,Florian Wirtz,MID,LIV,7.6,17.7,,,,,,,,,100.0,,,,,1.0
 496,Antonín Kinský,GKP,TOT,4.5,17.2,,,,,,,,,,,,,,1.0
 15,Martin Ødegaard,MID,ARS,6.7,16.7,,,,,,,,,,,,,,1.0
-427,Bryan Mbeumo,MID,MUN,7.8,16.7,,,,,,,,,,,,,,1.0
-229,James Tarkowski,DEF,EVE,6.2,15.1,,,,,,,,,,,,,,1.0
-356,Virgil van Dijk,DEF,LIV,6.4,14.9,,,,,,,,,100.0,,,,,1.0
-449,Lewis Hall,DEF,NEW,5.1,14.8,,,,,,,,,75.0,,,,,1.0
-368,Dominik Szoboszlai,MID,LIV,6.7,14.5,,,,,,,,,100.0,,,,,1.0
+427,Bryan Mbeumo,MID,MUN,7.8,16.4,,,,,,,,,,,,,,1.0
+356,Virgil van Dijk,DEF,LIV,6.4,15.0,,,,,,,,,100.0,,,,,1.0
+229,James Tarkowski,DEF,EVE,6.1,14.9,,,,,,,,,,,,,,1.0
+449,Lewis Hall,DEF,NEW,5.1,14.7,,,,,,,,,75.0,,,,,1.0
+368,Dominik Szoboszlai,MID,LIV,6.8,14.5,,,,,,,,,100.0,,,,,1.0
 572,Konstantinos Tzolakis,GKP,HUL,4.7,14.2,,,,,,,,,,,,,,1.0
 497,Martin Dubravka,GKP,TOT,3.9,13.8,,,,,,,,,,,,,,1.0
 13,Declan Rice,MID,ARS,7.5,13.5,,,,,,,,,100.0,,,,,1.0
-330,Jayden Bogle,DEF,LEE,4.9,12.8,,,,,,,,,,,,,,1.0
-504,Luka Vušković,DEF,BHA,5.4,12.2,,,,,,,,,,,,,,1.0
-388,Marc Guéhi,DEF,MCI,5.9,12.0,,,,,,,,,100.0,,,,,1.0
+330,Jayden Bogle,DEF,LEE,4.9,12.7,,,,,,,,,,,,,,1.0
+504,Luka Vušković,DEF,BHA,5.4,12.3,,,,,,,,,,,,,,1.0
+388,Marc Guéhi,DEF,MCI,5.9,11.9,,,,,,,,,100.0,,,,,1.0
 279,Semi Ajayi,DEF,HUL,4.2,11.8,,,,,,,,,100.0,,,,,1.0
 249,Thierno Barry,FWD,EVE,5.7,10.8,,,,,,,,,,,,,,1.0
-94,Kevin Schade,MID,BRE,6.0,10.5,,,,,,,,,100.0,,,,,1.0
-385,James Trafford,GKP,LEE,5.1,9.2,,,,,,,,,,,,,,1.0
+94,Kevin Schade,MID,BRE,6.0,10.4,,,,,,,,,100.0,,,,,1.0
+385,James Trafford,GKP,LEE,5.1,9.3,,,,,,,,,,,,,,1.0
+334,Tarik Muharemović,DEF,LEE,5.2,9.3,,,,,,,,,,,,,,1.0
 259,Issa Diop,DEF,IPS,3.9,9.2,,,,,,,,,,,,,,1.0
-334,Tarik Muharemović,DEF,LEE,5.2,9.2,,,,,,,,,,,,,,1.0
 286,Mohamed Belloumi,MID,HUL,5.2,9.1,,,,,,,,,100.0,,,,,1.0
-480,Morgan Gibbs-White,MID,NFO,7.8,8.8,,,,,,,,,100.0,,,,,1.0
+480,Morgan Gibbs-White,MID,NFO,7.8,9.1,,,,,,,,,100.0,,,,,1.0
 53,Johan Manzambi,MID,AVL,6.2,8.7,,,,,,,,,100.0,,,,,1.0
 226,Jordan Pickford,GKP,EVE,5.5,8.3,,,,,,,,,,,,,,1.0
-387,Nico O'Reilly,DEF,MCI,6.2,7.9,,,,,,,,,100.0,,,,,1.0
-138,Charalampos Kostoulas,FWD,BHA,5.7,7.9,,,,,,,,,,,,,,1.0
+387,Nico O'Reilly,DEF,MCI,6.2,7.8,,,,,,,,,100.0,,,,,1.0
+138,Charalampos Kostoulas,FWD,BHA,5.7,7.8,,,,,,,,,,,,,,1.0
 464,Yoane Wissa,FWD,NEW,5.8,7.0,,,,,,,,,,,,,,1.0
-412,Senne Lammens,GKP,MUN,4.8,6.8,,,,,,,,,,,,,,1.0
+236,Kiernan Dewsbury-Hall,MID,EVE,6.7,6.7,,,,,,,,,,,,,,1.0
 173,Bobby Thomas,DEF,COV,4.0,6.7,,,,,,,,,100.0,,,,,1.0
 384,Gianluigi Donnarumma,GKP,MCI,5.4,6.7,,,,,,,,,,,,,,1.0
-236,Kiernan Dewsbury-Hall,MID,EVE,6.7,6.7,,,,,,,,,,,,,,1.0
+412,Senne Lammens,GKP,MUN,4.7,6.7,,,,,,,,,,,,,,1.0
 175,Milan van Ewijk,DEF,COV,3.9,6.6,,,,,,,,,100.0,,,,,1.0
 88,Michael Kayode,DEF,BRE,4.5,6.3,,,,,,,,,,,,,,1.0
-106,Igor Thiago Nascimento Rodrigues,FWD,BRE,7.7,6.2,,,,,,,,,,,,,,1.0
+106,Igor Thiago Nascimento Rodrigues,FWD,BRE,7.7,6.1,,,,,,,,,,,,,,1.0
 277,John Egan,DEF,HUL,4.0,6.0,,,,,,,,,,,,,,1.0
 82,Caoimhín Kelleher,GKP,BRE,5.0,5.9,,,,,,,,,,,,,,1.0
 305,Leif Davis,DEF,IPS,4.0,5.8,,,,,,,,,100.0,,,,,1.0
-367,Cody Gakpo,MID,LIV,7.1,5.8,,,,,,,,,,,,,,1.0
+367,Cody Gakpo,MID,LIV,7.1,5.7,,,,,,,,,,,,,,1.0
 26,Kai Havertz,FWD,ARS,7.4,5.6,,,,,,,,,100.0,,,,,1.0
 499,Pedro Porro Sauceda,DEF,TOT,5.3,5.5,,,,,,,,,100.0,,,,,1.0
+453,Harvey Barnes,MID,NEW,6.0,5.5,,,,,,,,,,,,,,1.0
 428,Matheus Santos Carneiro da Cunha,MID,MUN,7.8,5.5,,,,,,,,,,,,,,1.0
 60,James Hill,DEF,BOU,5.7,5.4,,,,,,,,,,,,,,1.0
-453,Harvey Barnes,MID,NEW,6.0,5.4,,,,,,,,,,,,,,1.0
 565,Mamadou Sangaré,MID,BRE,5.3,5.3,,,,,,,,,,,,,,1.0
 579,Ronald Araujo,DEF,LIV,5.5,5.3,,,,,,,,,,,,,,1.0
 362,Jeremy Jacquet,DEF,LIV,5.1,5.2,,,,,,,,,100.0,,,,,1.0
@@ -73,8 +73,8 @@ player_id,name,pos,club,now_price,owned_by_%,xG_last4,xA_last4,xGI_last4,npXGI90
 237,Iliman Ndiaye,MID,MCI,5.7,4.8,,,,,,,,,,,,,,1.0
 469,Neco Williams,DEF,NFO,4.8,4.7,,,,,,,,,100.0,,,,,1.0
 127,Diego Gómez Amarilla,MID,BHA,5.1,4.6,,,,,,,,,,,,,,1.0
-627,Bradley Barcola,MID,LIV,8.1,4.5,,,,,,,,,,,,,,1.0
-418,Harry Maguire,DEF,MUN,4.5,4.5,,,,,,,,,100.0,,,,,1.0
+627,Bradley Barcola,MID,LIV,8.1,4.6,,,,,,,,,,,,,,1.0
+418,Harry Maguire,DEF,MUN,4.5,4.5,,,,,,,,,,,,,,1.0
 566,António João Pereira de Albuquerque Tavares da Silva,DEF,BOU,5.1,4.4,,,,,,,,,,,,,,1.0
 586,Nobel Mendy,DEF,HUL,4.1,4.4,,,,,,,,,100.0,,,,,1.0
 204,Tyrick Mitchell,DEF,CRY,4.4,4.3,,,,,,,,,,,,,,1.0
@@ -94,24 +94,24 @@ player_id,name,pos,club,now_price,owned_by_%,xG_last4,xA_last4,xGI_last4,npXGI90
 481,Elliot Anderson,MID,MCI,6.2,3.5,,,,,,,,,100.0,,,,,1.0
 57,Đorđe Petrović,GKP,BOU,4.5,3.5,,,,,,,,,,,,,,1.0
 61,Adrien Truffert,DEF,BOU,5.4,3.5,,,,,,,,,,,,,,1.0
-155,Enzo Fernández,MID,MCI,6.9,3.2,,,,,,,,,,,,,,1.0
+155,Enzo Fernández,MID,MCI,6.8,3.2,,,,,,,,,,,,,,1.0
 111,Jason Steele,GKP,BHA,3.9,3.2,,,,,,,,,,,,,,1.0
 32,Matty Cash,DEF,AVL,4.3,3.1,,,,,,,,,100.0,,,,,1.0
 301,Alex Palmer,GKP,IPS,3.9,3.1,,,,,,,,,,,,,,1.0
 542,Enzo Le Fée,MID,SUN,5.7,3.1,,,,,,,,,,,,,,1.0
 58,Fraser Forster,GKP,BOU,4.0,3.1,,,,,,,,,,,,,,1.0
 28,Emiliano Martínez Romero,GKP,CHE,4.9,3.1,,,,,,,,,100.0,,,,,1.0
-142,Reece James,DEF,CHE,5.2,3.1,,,,,,,,,,,,,,1.0
+142,Reece James,DEF,CHE,5.2,3.0,,,,,,,,,,,,,,1.0
 332,James Justin,DEF,LEE,4.6,3.0,,,,,,,,,,,,,,1.0
 25,Viktor Gyökeres,FWD,ARS,7.0,2.9,,,,,,,,,,,,,,1.0
 498,Marcos Senesi Barón,DEF,TOT,5.7,2.9,,,,,,,,,,,,,,1.0
 423,Luke Shaw,DEF,MUN,4.2,2.9,,,,,,,,,100.0,,,,,1.0
 569,Gonzalo García,FWD,FUL,5.7,2.7,,,,,,,,,,,,,,1.0
 502,Andrew Robertson,DEF,TOT,4.3,2.7,,,,,,,,,100.0,,,,,1.0
-304,Dara O'Shea,DEF,IPS,4.0,2.6,,,,,,,,,,,,,,1.0
+336,Noah Okafor,MID,LEE,5.8,2.6,,,,,,,,,100.0,,,,,1.0
 316,Emersonn Correia da Silva,FWD,IPS,5.4,2.6,,,,,,,,,100.0,,,,,1.0
+304,Dara O'Shea,DEF,IPS,4.0,2.6,,,,,,,,,,,,,,1.0
 268,Josh King,MID,FUL,5.3,2.5,,,,,,,,,100.0,,,,,1.0
-336,Noah Okafor,MID,LEE,5.8,2.5,,,,,,,,,100.0,,,,,1.0
 539,Luke O'Nien,DEF,SUN,3.9,2.5,,,,,,,,,,,,,,1.0
 67,Rayan Vitor Simplício Rocha,MID,BOU,6.3,2.4,,,,,,,,,,,,,,1.0
 129,Yasin Ayari,MID,BHA,5.5,2.4,,,,,,,,,100.0,,,,,1.0
@@ -124,7 +124,7 @@ player_id,name,pos,club,now_price,owned_by_%,xG_last4,xA_last4,xGI_last4,npXGI90
 454,Anthony Elanga,MID,NEW,6.0,2.2,,,,,,,,,100.0,,,,,1.0
 529,Robin Roefs,GKP,SUN,4.8,2.2,,,,,,,,,,,,,,1.0
 86,Keane Lewis-Potter,MID,BRE,5.5,2.2,,,,,,,,,,,,,,1.0
-401,Omar Marmoush,FWD,TOT,7.0,2.2,,,,,,,,,100.0,,,,,1.0
+401,Omar Marmoush,FWD,TOT,7.0,2.1,,,,,,,,,100.0,,,,,1.0
 69,Alex Scott,MID,BOU,5.9,2.1,,,,,,,,,100.0,,,,,1.0
 605,Malick Yalcouyé,MID,BHA,4.4,2.1,,,,,,,,,,,,,,1.0
 230,Jarrad Branthwaite,DEF,EVE,5.5,2.1,,,,,,,,,100.0,,,,,1.0
@@ -155,7 +155,7 @@ player_id,name,pos,club,now_price,owned_by_%,xG_last4,xA_last4,xGI_last4,npXGI90
 113,Ferdi Kadıoğlu,DEF,BHA,4.3,1.2,,,,,,,,,100.0,,,,,1.0
 417,Diogo Dalot Teixeira,DEF,MUN,4.7,1.2,,,,,,,,,,,,,,1.0
 101,Jordan Henderson,MID,CHE,4.9,1.2,,,,,,,,,100.0,,,,,1.0
-473,Ola Aina,DEF,NFO,4.2,1.2,,,,,,,,,,,,,,1.0
+473,Ola Aina,DEF,NFO,4.1,1.2,,,,,,,,,,,,,,1.0
 5,Jurriën Timber,DEF,ARS,6.5,1.2,,,,,,,,,100.0,,,,,1.0
 257,Calvin Bassey,DEF,FUL,4.5,1.2,,,,,,,,,,,,,,1.0
 393,Abdukodir Khusanov,DEF,MCI,5.3,1.2,,,,,,,,,100.0,,,,,1.0
@@ -172,32 +172,32 @@ player_id,name,pos,club,now_price,owned_by_%,xG_last4,xA_last4,xGI_last4,npXGI90
 357,Jeremie Frimpong,DEF,LIV,5.1,1.1,,,,,,,,,100.0,,,,,1.0
 491,Igor Jesus Maciel da Cruz,FWD,NFO,5.6,1.1,,,,,,,,,100.0,,,,,1.0
 489,Ryan Yates,MID,NFO,4.3,1.0,,,,,,,,,100.0,,,,,1.0
-14,Eberechi Eze,MID,ARS,6.2,1.0,,,,,,,,,,,,,,1.0
-38,Andrés García,DEF,AVL,4.0,1.0,,,,,,,,,,,,,,1.0
-41,Emiliano Buendía Stati,MID,AVL,5.8,1.0,,,,,,,,,,,,,,1.0
 159,Moisés Caicedo Corozo,MID,CHE,5.3,1.0,,,,,,,,,100.0,,,,,1.0
+38,Andrés García,DEF,AVL,4.0,1.0,,,,,,,,,,,,,,1.0
+14,Eberechi Eze,MID,ARS,6.2,1.0,,,,,,,,,,,,,,1.0
+198,Dean Henderson,GKP,CRY,4.9,1.0,,,,,,,,,100.0,,,,,1.0
 270,Harrison Reed,MID,FUL,4.3,1.0,,,,,,,,,,,,,,1.0
 556,Matt Targett,DEF,HUL,3.9,1.0,,,,,,,,,,,,,,1.0
 593,Amar Dedic,DEF,NEW,4.4,1.0,,,,,,,,,100.0,,,,,1.0
-198,Dean Henderson,GKP,CRY,4.9,1.0,,,,,,,,,100.0,,,,,1.0
 306,Jacob Greaves,DEF,IPS,3.8,1.0,,,,,,,,,,,,,,1.0
-251,Benjamin Lecomte,GKP,FUL,4.0,1.0,,,,,,,,,,,,,,1.0
-149,Levi Samuels Colwill,DEF,CHE,4.8,0.9,,,,,,,,,,,,,,1.0
-194,Brandon Thomas-Asante,FWD,COV,5.0,0.9,,,,,,,,,,,,,,1.0
 352,Freddie Woodman,GKP,LIV,3.9,0.9,,,,,,,,,,,,,,1.0
-389,Matheus Nunes,DEF,MCI,5.9,0.9,,,,,,,,,100.0,,,,,1.0
-495,Brandon Austin,GKP,TOT,4.0,0.9,,,,,,,,,,,,,,1.0
+508,Ben Davies,DEF,TOT,3.9,0.9,,,,,,,,,,,,,,1.0
 429,Marcus Rashford,MID,MUN,6.8,0.9,,,,,,,,,,,,,,1.0
 439,Benjamin Sesko,FWD,MUN,6.9,0.9,,,,,,,,,,,,,,1.0
-508,Ben Davies,DEF,TOT,3.9,0.9,,,,,,,,,,,,,,1.0
+495,Brandon Austin,GKP,TOT,4.0,0.9,,,,,,,,,,,,,,1.0
+389,Matheus Nunes,DEF,MCI,5.9,0.9,,,,,,,,,100.0,,,,,1.0
+149,Levi Samuels Colwill,DEF,CHE,4.8,0.9,,,,,,,,,,,,,,1.0
+41,Emiliano Buendía Stati,MID,AVL,5.8,0.9,,,,,,,,,,,,,,1.0
+16,Noni Madueke,MID,ARS,6.2,0.9,,,,,,,,,100.0,,,,,1.0
 419,Lisandro Martínez,DEF,MUN,4.8,0.9,,,,,,,,,100.0,,,,,1.0
-16,Noni Madueke,MID,ARS,6.2,0.8,,,,,,,,,100.0,,,,,1.0
+251,Benjamin Lecomte,GKP,FUL,4.0,0.9,,,,,,,,,,,,,,1.0
 532,Daniel Ballard,DEF,SUN,4.7,0.8,,,,,,,,,,,,,,1.0
-369,Rio Ngumoha,MID,LIV,5.7,0.8,,,,,,,,,,,,,,1.0
 371,Ryan Gravenberch,MID,LIV,5.8,0.8,,,,,,,,,25.0,,,,,1.0
-323,Kasey McAteer,MID,IPS,4.3,0.8,,,,,,,,,,,,,,1.0
-623,Dan Bentley,GKP,COV,3.9,0.8,,,,,,,,,,,,,,1.0
+369,Rio Ngumoha,MID,LIV,5.7,0.8,,,,,,,,,,,,,,1.0
 52,Alysson Edward Franco da Rocha dos Santos,MID,AVL,4.9,0.8,,,,,,,,,100.0,,,,,1.0
+623,Dan Bentley,GKP,COV,3.9,0.8,,,,,,,,,,,,,,1.0
+194,Brandon Thomas-Asante,FWD,COV,5.0,0.8,,,,,,,,,,,,,,1.0
+323,Kasey McAteer,MID,IPS,4.3,0.8,,,,,,,,,,,,,,1.0
 110,Carl Rushworth,GKP,COV,4.5,0.8,,,,,,,,,,,,,,1.0
 442,Nick Pope,GKP,NEW,4.8,0.8,,,,,,,,,,,,,,1.0
 338,Ethan Ampadu,MID,LEE,5.3,0.7,,,,,,,,,,,,,,1.0
@@ -248,4 +248,4 @@ player_id,name,pos,club,now_price,owned_by_%,xG_last4,xA_last4,xGI_last4,npXGI90
 308,Darnell Furlong,DEF,IPS,3.9,0.5,,,,,,,,,,,,,,1.0
 300,Christian Walton,GKP,IPS,4.4,0.5,,,,,,,,,,,,,,1.0
 302,David Button,GKP,IPS,4.0,0.5,,,,,,,,,,,,,,1.0
-327,Jaka Bijol,DEF,LEE,5.0,0.5,,,,,,,,,,,,,,1.0
+327,Jaka Bijol,DEF,LEE,4.9,0.5,,,,,,,,,,,,,,1.0
